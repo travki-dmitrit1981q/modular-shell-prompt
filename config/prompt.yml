@@ -1,0 +1,15 @@
+# Flat YAML subset: top-level key/value pairs and comments.
+symbol: ">"
+separator: " "
+show_path: true
+path_style: basename
+show_git: true
+git_dirty_marker: "*"
+show_exit: true
+show_exit_ok: true
+exit_ok_label: "ok"
+exit_fail_label: "err"
+color_path: "36"
+color_git: "35"
+color_ok: "32"
+color_error: "31"
