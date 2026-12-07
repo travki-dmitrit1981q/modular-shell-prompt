@@ -47,6 +47,8 @@ check_equal "symbol" ">" "$(prompt_config_get symbol '?')"
 check_equal "separator" " " "$(prompt_config_get separator '_')"
 check_equal "basename path" "src" "$(cd "${tmp}/src" && prompt_path_segment)"
 check_equal "home path" "~" "$(HOME="$tmp"; cd "$tmp"; prompt_path_segment)"
+printf 'path_style: full\n' > "${tmp}/full.yml"
+check_equal "full path style" "${tmp}/src" "$(PROMPT_CONFIG="${tmp}/full.yml"; cd "${tmp}/src"; prompt_path_segment)"
 
 PROMPT_LAST_STATUS=0
 check_equal "exit ok" "ok" "$(prompt_exit_segment)"
